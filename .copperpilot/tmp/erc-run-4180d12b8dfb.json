@@ -1,0 +1,622 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-18T06:02:26",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.1",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/388833fd-48b3-4817-b994-148b2c3d21e6",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [B_U1]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 0.7493
+                            },
+                            "uuid": "e8ebf679-c388-4ca5-824d-ce027acd4f9e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [T_C]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 0.9906
+                            },
+                            "uuid": "46581330-bf86-4902-b693-e5434719a783"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [T_C]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 1.1176
+                            },
+                            "uuid": "352ed22d-f8a4-4bae-bb2a-9cab74fcda8c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [T_C]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 1.2446
+                            },
+                            "uuid": "af025644-0807-4d40-ab11-4313fc86e92d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [T_R]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 1.3716
+                            },
+                            "uuid": "7b23fabb-cbd5-44f5-86bf-aabb6a463052"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [T_R]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 1.4986
+                            },
+                            "uuid": "cd231ad8-37c1-426d-9539-968232266c9a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol SW1 [T_SW]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 1.6256
+                            },
+                            "uuid": "adb7082c-8dfb-4706-bb70-1c631afb4ecf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol SW2 [T_SW]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 1.7526
+                            },
+                            "uuid": "a5c786ed-3686-4e2f-a731-58ee0173958f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [B_J1]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 1.905
+                            },
+                            "uuid": "71d99eaf-4ee9-48a7-ad4f-7b6373d7d6ce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [B_J3]",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 0.6985
+                            },
+                            "uuid": "40526448-ecf7-43d6-8649-583f5d14e214"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol F1 [T_FUSE]",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 0.8636
+                            },
+                            "uuid": "e4c98e55-7a04-4097-8fe0-e8088bfb70e3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol RV1 [T_MOV]",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 0.9906
+                            },
+                            "uuid": "f8d6c5d1-5856-469a-9fc7-caaccc031666"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'PE'",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 0.6985
+                            },
+                            "uuid": "0195225a-3b73-4044-8bbf-36887d191896"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol PS1 [B_PS1]",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 1.1303
+                            },
+                            "uuid": "b3e95a88-e25e-4385-ae81-68ce8c3174c0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [B_U2]",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 1.3081
+                            },
+                            "uuid": "86c5a47b-ad45-4f70-a255-416f36ed5ce8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [T_C]",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 1.4732
+                            },
+                            "uuid": "79ae7412-ca59-4648-b150-99f9d0b68fa1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [T_C]",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 1.6002
+                            },
+                            "uuid": "81119609-4643-4992-b5bc-d8fbf8aec73d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol F2 [T_FUSE]",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 1.7272
+                            },
+                            "uuid": "cbd81a9e-c901-4247-aa51-c791a77d57bb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol F3 [T_FUSE]",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 1.8542
+                            },
+                            "uuid": "bb07dd06-c5f0-44e4-96e6-76cb1d6d6cff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [B_J2]",
+                            "pos": {
+                                "x": 3.3401,
+                                "y": 0.762
+                            },
+                            "uuid": "c89d931c-d185-41e9-a90b-66dae1ccd11d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol R3 [T_R]",
+                            "pos": {
+                                "x": 3.3401,
+                                "y": 0.9271
+                            },
+                            "uuid": "0bd0a472-9fab-4cb5-9941-b11b27e004ae"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol R4 [T_R]",
+                            "pos": {
+                                "x": 3.3401,
+                                "y": 1.0541
+                            },
+                            "uuid": "7354f498-08df-44fa-96f1-d53babe3c76c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [T_C]",
+                            "pos": {
+                                "x": 3.3401,
+                                "y": 1.1811
+                            },
+                            "uuid": "4bb6f101-5cc6-4c05-a5de-dd13f81bee25"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol SW3 [T_SW]",
+                            "pos": {
+                                "x": 3.3401,
+                                "y": 1.3081
+                            },
+                            "uuid": "57c3a2a4-ef61-41ce-88fd-b3bff15fb2c6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol SW4 [T_SW]",
+                            "pos": {
+                                "x": 3.3401,
+                                "y": 1.4351
+                            },
+                            "uuid": "4b56f6d6-5509-44cc-aeb5-ae017a7e8697"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol R5 [T_R]",
+                            "pos": {
+                                "x": 3.3401,
+                                "y": 1.5621
+                            },
+                            "uuid": "17f826fe-6e45-4dca-8221-259e7404a95a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol D1 [T_LED]",
+                            "pos": {
+                                "x": 3.3401,
+                                "y": 1.6891
+                            },
+                            "uuid": "ba638f79-90d4-4d52-a09d-015989316bb0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol R6 [T_R]",
+                            "pos": {
+                                "x": 4.3053,
+                                "y": 0.8001
+                            },
+                            "uuid": "9ecbc18e-8742-4205-91b9-ec17e507623a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol R7 [T_R]",
+                            "pos": {
+                                "x": 4.3053,
+                                "y": 0.9271
+                            },
+                            "uuid": "39d6f10d-5877-4c9a-afc4-0f989faece0c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol Q1 [B_Q1]",
+                            "pos": {
+                                "x": 4.3053,
+                                "y": 1.0668
+                            },
+                            "uuid": "62cafade-22ac-4167-85b0-ae10c23f7684"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol D2 [T_DK]",
+                            "pos": {
+                                "x": 4.3053,
+                                "y": 1.2319
+                            },
+                            "uuid": "6aecd316-a05c-47cf-b818-2dbe5a4e818a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol K1 [B_K1]",
+                            "pos": {
+                                "x": 4.3053,
+                                "y": 1.3716
+                            },
+                            "uuid": "b51b213d-c8e2-4e88-94b4-0332c97c8e76"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [B_J4]",
+                            "pos": {
+                                "x": 4.3053,
+                                "y": 1.5367
+                            },
+                            "uuid": "1bd1a2ac-5013-4e17-84fb-4d52c9392496"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol R8 [T_R]",
+                            "pos": {
+                                "x": 5.0673,
+                                "y": 0.8001
+                            },
+                            "uuid": "bc60c9ad-7f8d-4eda-8079-213a35b5e419"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol R9 [T_R]",
+                            "pos": {
+                                "x": 5.0673,
+                                "y": 0.9271
+                            },
+                            "uuid": "cc808e1d-cb45-405c-9065-c3c925a961b3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 [B_Q2]",
+                            "pos": {
+                                "x": 5.0673,
+                                "y": 1.0668
+                            },
+                            "uuid": "5b365ed2-5d37-4a9d-90fc-e0917ef63143"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol D3 [T_DK]",
+                            "pos": {
+                                "x": 5.0673,
+                                "y": 1.2319
+                            },
+                            "uuid": "0bbb2f8a-44ed-4511-afe1-882be799c65f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol K2 [B_K2]",
+                            "pos": {
+                                "x": 5.0673,
+                                "y": 1.3716
+                            },
+                            "uuid": "0c65bc28-54e4-4ea3-9428-28236de20c51"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'reedmesh'",
+                    "items": [
+                        {
+                            "description": "Symbol J5 [B_J5]",
+                            "pos": {
+                                "x": 5.0673,
+                                "y": 1.5367
+                            },
+                            "uuid": "d6ee4902-c9e5-4326-bd99-8357eeb09bfc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "esp32_home_automation.kicad_sch"
+}

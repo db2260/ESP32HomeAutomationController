@@ -1,0 +1,198 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-18T06:15:01",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.1",
+    "schematic_parity": [],
+    "source": "esp32_home_automation.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone [/GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "dc41017c-fa94-4ada-8905-8434fa289635"
+                },
+                {
+                    "description": "Zone [/GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "dc41017c-fa94-4ada-8905-8434fa289635"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1817 mm)",
+            "items": [
+                {
+                    "description": "Via [/GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 22.86,
+                        "y": 49.0
+                    },
+                    "uuid": "5606c055-fdd5-427f-97de-b0d9f9e7afbf"
+                },
+                {
+                    "description": "Track [/+5V] on In2.Cu, length 9.0923 mm",
+                    "pos": {
+                        "x": 27.8204,
+                        "y": 44.8623
+                    },
+                    "uuid": "73839e33-f866-4fc7-ac57-d3050cc25542"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0528 mm)",
+            "items": [
+                {
+                    "description": "Via [/GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 22.86,
+                        "y": 49.0
+                    },
+                    "uuid": "5606c055-fdd5-427f-97de-b0d9f9e7afbf"
+                },
+                {
+                    "description": "Track [/BTN1] on In1.Cu, length 30.2414 mm",
+                    "pos": {
+                        "x": 23.3128,
+                        "y": 72.663
+                    },
+                    "uuid": "d100c98b-3bd5-448d-9802-84e85fbbc584"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer In1.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [/GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "5ed62dc0-c118-4d5e-a119-7feed53143a0"
+                },
+                {
+                    "description": "PTH pad 2 [/GND] of J1",
+                    "pos": {
+                        "x": 5.5,
+                        "y": 50.54
+                    },
+                    "uuid": "8febef33-b786-4305-861d-50d49a9acd52"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [/GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "dc41017c-fa94-4ada-8905-8434fa289635"
+                },
+                {
+                    "description": "Pad 2 [/GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 22.8625,
+                        "y": 51.0
+                    },
+                    "uuid": "cb5ae0d9-d859-4c15-9a8b-ad66cb59e29c"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/BTN1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 75.0
+                    },
+                    "uuid": "4937fd18-b499-4bfa-b68c-0d0e6cd3bcf7"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/TXD0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 50.5
+                    },
+                    "uuid": "dc358385-df9e-41a0-ad92-5f1c2d9c0eac"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Footprint 'ESP32-WROOM-32' does not match copy in library 'RF_Module'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 33.0,
+                        "y": 32.0
+                    },
+                    "uuid": "fb15a07d-7a9a-43d0-a502-e538683ae249"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}
